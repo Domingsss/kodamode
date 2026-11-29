@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+bin/
+obj/
+.gradle/
+local.properties
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editor & OS
+.vscode/*
+!.vscode/extensions.json
+.vs/
+*.user
+*.suo
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+appsettings.Local.json
+
+# Mobile signing & packages
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Test coverage
+coverage/
